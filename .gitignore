@@ -4,4 +4,6 @@ __pycache__/
 instance/
 *.pyc
 .DS_Store
+# Ignore env files
+/backend/.env
 
